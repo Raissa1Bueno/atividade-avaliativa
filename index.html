@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade do André</title>
+</head>
+<body>
+    <h2>1. getElementById</h2>
+    <p id="texto"> Oie,troque o texto !!</p>
+    <button onclick="trocarTexto()">Trocar texto</button>
+    <hr>
+    
+    <h2>2. querySelector</h2>
+    <p id="msg">Clique aqui para visualizar a mensagem</p> <button onclick="mostrarMensagem()">Mostrar mensagem</button>
+    <hr>
+
+    <h2>3. querySelectorAll</h2>
+    <ul>
+        <li>Ban</li>
+        <li>Diane</li>
+        <li>Merlin</li>
+    </ul>
+    <button onclick="destacarProdutos()">Destacar produtos</button>
+
+    <div class="caixa">
+        <p id="paraEsconder">Sumiuu</p>
+    </div>
+    <button onclick="esconder()">Esconder</button>
+    <button onclick="atividade6()">Mostrar</button>
+
+    <script>
+        function trocarTexto() {
+            document.getElementById('texto').textContent = 'Parabéns você trocou o texto!';
+        }
+
+        function mostrarMensagem() {
+            // A função JavaScript já estava buscando pelo ID correto '#msg'
+            document.querySelector('#msg').textContent = 'Você é uma borboleta,então voe!!!';
+        }
+
+        function destacarProdutos() {
+            const produtos = document.querySelectorAll('li'); 
+            
+            produtos.forEach(item => {
+                item.style.backgroundColor = 'pink';
+            });
+        }
+
+        function esconder() {
+            document.getElementById('paraEsconder').style.display = 'none';
+        }
+        
+        function atividade6() {
+            document.getElementById('paraEsconder').style.display = 'block'; 
+        }
+    </script>
+</body>
+</html>
